@@ -24,7 +24,7 @@ export default async function Home() {
     <main className="wrap">
       <header className="head">
         <h1>Wedangnya</h1>
-        <p>Wedang hangat dan jajanan tradisional, diseduh pelan-pelan.</p>
+        <p>Wedang hangat dan jajanan tradisional yang sehat nan bermanfaat.</p>
       </header>
 
       <div className="grid">
